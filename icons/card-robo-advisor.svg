@@ -24,12 +24,12 @@
   <!-- Glowing top edge -->
   <path d="M 8 0 L 372 0" stroke="url(#glow-grad)" stroke-width="2.5" />
   
-  <text x="20" y="32" class="title">🤖 Bias-Aware Robo-Advisory System</text>
+  <text x="20" y="32" class="title">🤖 Explainable AI Robo-Advisory System</text>
   <text x="20" y="48" class="tag">FINAL YEAR RESEARCH • ONGOING</text>
   
   <!-- Description -->
-  <text x="20" y="68" class="desc">An explainable financial advisor designed to identify &amp; mitigate</text>
-  <text x="20" y="81" class="desc">cognitive biases in investment decision-making processes.</text>
+  <text x="20" y="68" class="desc">An explainable financial advisor designed to deliver transparent,</text>
+  <text x="20" y="81" class="desc">interpretable, and trustworthy investment recommendations.</text>
   
   <!-- Tech tags -->
   <g transform="translate(20, 93)">

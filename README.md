@@ -41,7 +41,7 @@
 
 <div align="center">
   <a href="https://github.com/dulshanchamika" target="_blank">
-    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 500px; border-radius: 8px; margin: 12px 0;" />
+    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Explainable AI Robo-Advisor" style="width: 100%; max-width: 500px; border-radius: 8px; margin: 12px 0;" />
   </a>
   <br/>
   <a href="https://github.com/dulshanchamika" target="_blank">
