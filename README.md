@@ -110,6 +110,14 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's GitHub Stats" height="165" style="margin: 5px;" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's Top Languages" height="165" style="margin: 5px;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8&hide_border=false&cache_seconds=86400" alt="Dulshan's GitHub Stats" height="165" style="margin: 5px;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8&cache_seconds=86400" alt="Dulshan's Top Languages" height="165" style="margin: 5px;" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dulshanchamika&theme=transparent&background=0a071b&border=30363d&stroke=6366f1&ring=a855f7&fire=a855f7&currStreakNum=cbd5e1&sideNums=cbd5e1&currStreakLabel=a855f7&sideLabels=6366f1&dates=64748b&border_radius=8" alt="Dulshan's GitHub Streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dulshanchamika&bg_color=0a071b&color=a855f7&line=6366f1&point=a855f7&area=true&area_color=6366f1&border_color=30363d&hide_border=false&radius=8" alt="Dulshan's Activity Graph" width="95%" />
 </p>
