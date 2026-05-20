@@ -111,6 +111,9 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8&hide_border=false&cache_seconds=86400" alt="Dulshan's GitHub Stats" height="165" style="margin: 5px;" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8&cache_seconds=86400" alt="Dulshan's Top Languages" height="165" style="margin: 5px;" />
 </p>
 
