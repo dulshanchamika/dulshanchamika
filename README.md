@@ -39,37 +39,27 @@
 <h3 align="center">🚀 Featured Projects</h3>
 <br/>
 
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="10" style="border-collapse: separate; border-spacing: 15px 15px;">
-  <tr>
-    <td width="50%" align="center" valign="top" style="border: none;">
-      <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 440px; border-radius: 8px;" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top" style="border: none;">
-      <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" style="width: 100%; max-width: 440px; border-radius: 8px;" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top" style="border: none;">
-      <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" style="width: 100%; max-width: 440px; border-radius: 8px;" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle" style="border: none;">
-      <br/>
-      <a href="https://github.com/dulshanchamika?tab=repositories" target="_blank">
-        <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-      </a>
-      <br/><br/>
-      <p align="center" style="font-family: 'Inter', sans-serif; font-size: 13px; color: #cbd5e1;">
-        Discover more automation architectures and machine learning pipelines in my repositories!
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/dulshanchamika" target="_blank">
+    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 500px; border-radius: 8px; margin: 12px 0;" />
+  </a>
+  <br/>
+  <a href="https://github.com/dulshanchamika" target="_blank">
+    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" style="width: 100%; max-width: 500px; border-radius: 8px; margin: 12px 0;" />
+  </a>
+  <br/>
+  <a href="https://github.com/dulshanchamika" target="_blank">
+    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" style="width: 100%; max-width: 500px; border-radius: 8px; margin: 12px 0;" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/dulshanchamika?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
+  </a>
+  <br/><br/>
+  <p style="font-family: 'Inter', sans-serif; font-size: 13px; color: #cbd5e1; max-width: 500px; text-align: center; line-height: 1.6;">
+    Discover more automation architectures and machine learning pipelines in my repositories!
+  </p>
+</div>
 
 ---
 
