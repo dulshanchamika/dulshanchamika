@@ -39,7 +39,7 @@
     <rect x="56" width="70" height="15" class="tech-pill" />
     <text x="62" y="11" class="tech-text">TENSORFLOW</text>
     
-    <rect x="132" width="95" height="15" class="tech-pill" />
+    <rect x="132" width="83" height="15" class="tech-pill" />
     <text x="138" y="11" class="tech-text">EXPLAINABLE AI</text>
   </g>
 </svg>
