@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=dulshanchamika&label=Profile%20views&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<p align="center" style="font-family: 'Inter', -apple-system, sans-serif; font-size: 16px; line-height: 1.8; color: #cbd5e1;">
+<p align="center" style="font-family: 'Inter', -apple-system, sans-serif; font-size: 18px; line-height: 1.8; color: #cbd5e1;">
   🎓 <b>Final-Year Computer Science Undergraduate</b> from Sri Lanka
   <br/>
   💻 Specializing in <b>Cloud Infrastructure, Automation,</b> and <b>MLOps Pipelines</b>
@@ -56,7 +56,7 @@
     <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" height="38" />
   </a>
   <br/><br/>
-  <p style="font-family: 'Inter', sans-serif; font-size: 15px; color: #cbd5e1; max-width: 500px; text-align: center; line-height: 1.6; font-weight: 500;">
+  <p style="font-family: 'Inter', sans-serif; font-size: 18px; color: #cbd5e1; max-width: 500px; text-align: center; line-height: 1.6; font-weight: 500;">
     Discover more automation architectures and machine learning pipelines in my repositories!
   </p>
 </div>
@@ -69,7 +69,7 @@
 
 <div align="center">
   <h4>⚙️ Cloud &amp; DevOps Infrastructure</h4>
-  <img src="https://img.shields.io/badge/Amazon_AWS-111111?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Amazon_AWS-111111?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
   <img src="https://img.shields.io/badge/Google_Cloud-111111?style=for-the-badge&logo=google-cloud&logoColor=4285F4" alt="GCP" />
   <img src="https://img.shields.io/badge/Microsoft_Azure-111111?style=for-the-badge&logo=microsoft-azure&logoColor=0078D4" alt="Azure" />
   <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
