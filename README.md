@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=dulshanchamika&label=Profile%20views&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<p align="center" style="font-family: 'Inter', -apple-system, sans-serif; font-size: 18px; line-height: 1.8; color: #cbd5e1;">
+<p align="center" style="font-family: 'Inter', -apple-system, sans-serif; font-size: 22px; line-height: 1.8; color: #cbd5e1;">
   🎓 <b>Final-Year Computer Science Undergraduate</b> from Sri Lanka
   <br/>
   💻 Specializing in <b>Cloud Infrastructure, Automation,</b> and <b>MLOps Pipelines</b>
@@ -53,10 +53,10 @@
   </a>
   <br/><br/>
   <a href="https://github.com/dulshanchamika?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" height="38" />
+    <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" height="44" />
   </a>
   <br/><br/>
-  <p style="font-family: 'Inter', sans-serif; font-size: 18px; color: #cbd5e1; max-width: 500px; text-align: center; line-height: 1.6; font-weight: 500;">
+  <p style="font-family: 'Inter', sans-serif; font-size: 22px; color: #cbd5e1; max-width: 500px; text-align: center; line-height: 1.6; font-weight: 800;">
     Discover more automation architectures and machine learning pipelines in my repositories!
   </p>
 </div>
