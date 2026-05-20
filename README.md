@@ -39,47 +39,34 @@
 <h3 align="center">🚀 Featured Projects</h3>
 <br/>
 
-<table align="center" width="100%">
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="10" style="border-collapse: separate; border-spacing: 15px 15px;">
   <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 Bias-Aware Explainable Robo-Advisory System</h4>
-      <p><em>Final Year Research • Ongoing</em></p>
-      <p>An intelligent, explainable financial advisor designed to identify, explain, and mitigate cognitive biases in investment decision-making processes.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-        <img src="https://img.shields.io/badge/Explainable_AI-007ACC?style=flat-square" />
-      </p>
+    <td width="50%" align="center" valign="top" style="border: none;">
+      <a href="https://github.com/dulshanchamika" target="_blank">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 380px; border-radius: 8px;" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h4>🎬 Full-Stack Movie Watchlist Application</h4>
-      <p><em>Production Web Application • MERN + Prisma</em></p>
-      <p>A feature-rich platform to search, curate, and review films with seamless real-time syncing and robust database schemas.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      </p>
+    <td width="50%" align="center" valign="top" style="border: none;">
+      <a href="https://github.com/dulshanchamika" target="_blank">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" style="width: 100%; max-width: 380px; border-radius: 8px;" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🐳 ML Model Deployment (Docker & BentoML)</h4>
-      <p><em>MLOps & Infrastructure Project</em></p>
-      <p>Containerized pipelines for high-performance machine learning model serving, utilizing BentoML for API packaging and Docker for microservices.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/BentoML-FF4C1C?style=flat-square" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <br/><br/>
-      <a href="https://github.com/dulshanchamika?tab=repositories" target="_blank">
-        <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All-6366f1?style=for-the-badge" alt="Explore Repositories" />
+    <td width="50%" align="center" valign="top" style="border: none;">
+      <a href="https://github.com/dulshanchamika" target="_blank">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" style="width: 100%; max-width: 380px; border-radius: 8px;" />
       </a>
-      <p>Check out my other open-source repositories and experimental setups below!</p>
+    </td>
+    <td width="50%" align="center" valign="middle" style="border: none;">
+      <br/>
+      <a href="https://github.com/dulshanchamika?tab=repositories" target="_blank">
+        <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
+      </a>
+      <br/><br/>
+      <p align="center" style="font-family: 'Inter', sans-serif; font-size: 12px; color: #cbd5e1;">
+        Discover more automation architectures and machine learning pipelines in my repositories!
+      </p>
     </td>
   </tr>
 </table>
@@ -90,49 +77,37 @@
 <h3 align="center">🛠️ Technical Toolbox</h3>
 <br/>
 
-<table align="center" width="100%">
-  <tr>
-    <th align="center" width="33%">⚙️ DevOps &amp; Cloud</th>
-    <th align="center" width="33%">🧠 MLOps &amp; AI Stack</th>
-    <th align="center" width="33%">💻 Software Foundations</th>
-  </tr>
-  <tr>
-    <!-- COLUMN 1: DEVOPS & CLOUD -->
-    <td align="center" valign="top">
-      <br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/AWS-Dark.svg" alt="AWS" width="40" height="40" title="AWS" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Docker.svg" alt="Docker" width="40" height="40" title="Docker" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Git.svg" alt="Git" width="40" height="40" title="Git" style="margin: 5px;" />
-      <br/><br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Github-Dark.svg" alt="GitHub" width="40" height="40" title="GitHub" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" style="margin: 5px;" />
-    </td>
-    <!-- COLUMN 2: MLOPS & AI STACK -->
-    <td align="center" valign="top">
-      <br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Python-Dark.svg" alt="Python" width="40" height="40" title="Python" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" style="margin: 5px;" />
-    </td>
-    <!-- COLUMN 3: SOFTWARE FOUNDATIONS -->
-    <td align="center" valign="top">
-      <br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/React-Dark.svg" alt="React" width="40" height="40" title="React" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NextJS-Dark.svg" alt="Next.js" width="40" height="40" title="Next.js" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NestJS-Dark.svg" alt="NestJS" width="40" height="40" title="NestJS" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NodeJS-Dark.svg" alt="Node.js" width="40" height="40" title="Node.js" style="margin: 5px;" />
-      <br/><br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TypeScript.svg" alt="TypeScript" width="40" height="40" title="TypeScript" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/JavaScript.svg" alt="JavaScript" width="40" height="40" title="JavaScript" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TailwindCSS-Dark.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS" style="margin: 5px;" />
-      <br/><br/>
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/MongoDB.svg" alt="MongoDB" width="40" height="40" title="MongoDB" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" style="margin: 5px;" />
-      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" title="MySQL" style="margin: 5px;" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h4>⚙️ Cloud &amp; DevOps Infrastructure</h4>
+  <img src="https://img.shields.io/badge/Amazon_AWS-111111?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-111111?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=github-actions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  
+  <br/><br/>
+  <h4>🧠 MLOps &amp; Machine Learning</h4>
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/MLflow-111111?style=for-the-badge&logo=mlflow&logoColor=0194E2" alt="MLflow" />
+  
+  <br/><br/>
+  <h4>💻 Software Engineering Foundations</h4>
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NestJS-111111?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="TailwindCSS" />
+</div>
 
 ---
 
@@ -141,9 +116,6 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's GitHub Stats" height="165" style="margin: 5px;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0a071b&border_color=30363d&border_radius=8" alt="Dulshan's Top Languages" height="165" style="margin: 5px;" />
 </p>
