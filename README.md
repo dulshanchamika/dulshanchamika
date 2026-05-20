@@ -43,19 +43,19 @@
   <tr>
     <td width="50%" align="center" valign="top" style="border: none;">
       <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 380px; border-radius: 8px;" />
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Bias-Aware Robo-Advisor" style="width: 100%; max-width: 440px; border-radius: 8px;" />
       </a>
     </td>
     <td width="50%" align="center" valign="top" style="border: none;">
       <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" style="width: 100%; max-width: 380px; border-radius: 8px;" />
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" style="width: 100%; max-width: 440px; border-radius: 8px;" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" style="border: none;">
       <a href="https://github.com/dulshanchamika" target="_blank">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" style="width: 100%; max-width: 380px; border-radius: 8px;" />
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" style="width: 100%; max-width: 440px; border-radius: 8px;" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle" style="border: none;">
@@ -64,7 +64,7 @@
         <img src="https://img.shields.io/badge/Explore%20Repositories-View%20All%20Projects-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
       </a>
       <br/><br/>
-      <p align="center" style="font-family: 'Inter', sans-serif; font-size: 12px; color: #cbd5e1;">
+      <p align="center" style="font-family: 'Inter', sans-serif; font-size: 13px; color: #cbd5e1;">
         Discover more automation architectures and machine learning pipelines in my repositories!
       </p>
     </td>
@@ -80,8 +80,12 @@
 <div align="center">
   <h4>⚙️ Cloud &amp; DevOps Infrastructure</h4>
   <img src="https://img.shields.io/badge/Amazon_AWS-111111?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-111111?style=for-the-badge&logo=google-cloud&logoColor=4285F4" alt="GCP" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-111111?style=for-the-badge&logo=microsoft-azure&logoColor=0078D4" alt="Azure" />
   <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-111111?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-111111?style=for-the-badge&logo=terraform&logoColor=7B42BC" alt="Terraform" />
+  <br/><br/>
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=github-actions&logoColor=2088FF" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
