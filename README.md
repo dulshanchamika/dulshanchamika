@@ -108,7 +108,6 @@
       <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" style="margin: 5px;" />
       <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" style="margin: 5px;" />
     </td>
-    
     <!-- COLUMN 2: MLOPS & AI STACK -->
     <td align="center" valign="top">
       <br/>
@@ -116,7 +115,6 @@
       <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" style="margin: 5px;" />
       <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" style="margin: 5px;" />
     </td>
-
     <!-- COLUMN 3: SOFTWARE FOUNDATIONS -->
     <td align="center" valign="top">
       <br/>
