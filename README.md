@@ -100,123 +100,38 @@
     <!-- COLUMN 1: DEVOPS & CLOUD -->
     <td align="center" valign="top">
       <br/>
-      <!-- AWS -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/AWS-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/AWS-Light.svg">
-        <img src="icons/AWS-Dark.svg" alt="AWS" width="40" height="40" title="AWS" />
-      </picture>
-      <!-- Docker -->
-      <picture>
-        <img src="icons/Docker.svg" alt="Docker" width="40" height="40" title="Docker" />
-      </picture>
-      <!-- Git -->
-      <picture>
-        <img src="icons/Git.svg" alt="Git" width="40" height="40" title="Git" />
-      </picture>
+      <img src="icons/AWS-Dark.svg" alt="AWS" width="40" height="40" title="AWS" style="margin: 5px;" />
+      <img src="icons/Docker.svg" alt="Docker" width="40" height="40" title="Docker" style="margin: 5px;" />
+      <img src="icons/Git.svg" alt="Git" width="40" height="40" title="Git" style="margin: 5px;" />
       <br/><br/>
-      <!-- GitHub -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/Github-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/Github-Light.svg">
-        <img src="icons/Github-Dark.svg" alt="GitHub" width="40" height="40" title="GitHub" />
-      </picture>
-      <!-- Linux -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/Linux-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/Linux-Light.svg">
-        <img src="icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" />
-      </picture>
-      <!-- Vercel -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/Vercel-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/Vercel-Light.svg">
-        <img src="icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" />
-      </picture>
+      <img src="icons/Github-Dark.svg" alt="GitHub" width="40" height="40" title="GitHub" style="margin: 5px;" />
+      <img src="icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" style="margin: 5px;" />
+      <img src="icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" style="margin: 5px;" />
     </td>
     
     <!-- COLUMN 2: MLOPS & AI STACK -->
     <td align="center" valign="top">
       <br/>
-      <!-- Python -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/Python-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/Python-Light.svg">
-        <img src="icons/Python-Dark.svg" alt="Python" width="40" height="40" title="Python" />
-      </picture>
-      <!-- TensorFlow -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/TensorFlow-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/TensorFlow-Light.svg">
-        <img src="icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" />
-      </picture>
-      <!-- PyTorch -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/PyTorch-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/PyTorch-Light.svg">
-        <img src="icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" />
-      </picture>
+      <img src="icons/Python-Dark.svg" alt="Python" width="40" height="40" title="Python" style="margin: 5px;" />
+      <img src="icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" style="margin: 5px;" />
+      <img src="icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" style="margin: 5px;" />
     </td>
 
     <!-- COLUMN 3: SOFTWARE FOUNDATIONS -->
     <td align="center" valign="top">
       <br/>
-      <!-- React -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/React-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/React-Light.svg">
-        <img src="icons/React-Dark.svg" alt="React" width="40" height="40" title="React" />
-      </picture>
-      <!-- NextJS -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/NextJS-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/NextJS-Light.svg">
-        <img src="icons/NextJS-Dark.svg" alt="NextJS" width="40" height="40" title="Next.js" />
-      </picture>
-      <!-- NestJS -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/NestJS-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/NestJS-Light.svg">
-        <img src="icons/NestJS-Dark.svg" alt="NestJS" width="40" height="40" title="NestJS" />
-      </picture>
-      <!-- NodeJS -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/NodeJS-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/NodeJS-Light.svg">
-        <img src="icons/NodeJS-Dark.svg" alt="NodeJS" width="40" height="40" title="Node.js" />
-      </picture>
+      <img src="icons/React-Dark.svg" alt="React" width="40" height="40" title="React" style="margin: 5px;" />
+      <img src="icons/NextJS-Dark.svg" alt="Next.js" width="40" height="40" title="Next.js" style="margin: 5px;" />
+      <img src="icons/NestJS-Dark.svg" alt="NestJS" width="40" height="40" title="NestJS" style="margin: 5px;" />
+      <img src="icons/NodeJS-Dark.svg" alt="Node.js" width="40" height="40" title="Node.js" style="margin: 5px;" />
       <br/><br/>
-      <!-- TypeScript -->
-      <picture>
-        <img src="icons/TypeScript.svg" alt="TypeScript" width="40" height="40" title="TypeScript" />
-      </picture>
-      <!-- JavaScript -->
-      <picture>
-        <img src="icons/JavaScript.svg" alt="JavaScript" width="40" height="40" title="JavaScript" />
-      </picture>
-      <!-- TailwindCSS -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/TailwindCSS-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/TailwindCSS-Light.svg">
-        <img src="icons/TailwindCSS-Dark.svg" alt="TailwindCSS" width="40" height="40" title="Tailwind CSS" />
-      </picture>
+      <img src="icons/TypeScript.svg" alt="TypeScript" width="40" height="40" title="TypeScript" style="margin: 5px;" />
+      <img src="icons/JavaScript.svg" alt="JavaScript" width="40" height="40" title="JavaScript" style="margin: 5px;" />
+      <img src="icons/TailwindCSS-Dark.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS" style="margin: 5px;" />
       <br/><br/>
-      <!-- MongoDB -->
-      <picture>
-        <img src="icons/MongoDB.svg" alt="MongoDB" width="40" height="40" title="MongoDB" />
-      </picture>
-      <!-- PostgreSQL -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/PostgreSQL-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/PostgreSQL-Light.svg">
-        <img src="icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" />
-      </picture>
-      <!-- MySQL -->
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="icons/MySQL-Dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="icons/MySQL-Light.svg">
-        <img src="icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" title="MySQL" />
-      </picture>
+      <img src="icons/MongoDB.svg" alt="MongoDB" width="40" height="40" title="MongoDB" style="margin: 5px;" />
+      <img src="icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" style="margin: 5px;" />
+      <img src="icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" title="MySQL" style="margin: 5px;" />
     </td>
   </tr>
 </table>
