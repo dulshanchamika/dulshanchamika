@@ -100,38 +100,38 @@
     <!-- COLUMN 1: DEVOPS & CLOUD -->
     <td align="center" valign="top">
       <br/>
-      <img src="icons/AWS-Dark.svg" alt="AWS" width="40" height="40" title="AWS" style="margin: 5px;" />
-      <img src="icons/Docker.svg" alt="Docker" width="40" height="40" title="Docker" style="margin: 5px;" />
-      <img src="icons/Git.svg" alt="Git" width="40" height="40" title="Git" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/AWS-Dark.svg" alt="AWS" width="40" height="40" title="AWS" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Docker.svg" alt="Docker" width="40" height="40" title="Docker" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Git.svg" alt="Git" width="40" height="40" title="Git" style="margin: 5px;" />
       <br/><br/>
-      <img src="icons/Github-Dark.svg" alt="GitHub" width="40" height="40" title="GitHub" style="margin: 5px;" />
-      <img src="icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" style="margin: 5px;" />
-      <img src="icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Github-Dark.svg" alt="GitHub" width="40" height="40" title="GitHub" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Linux-Dark.svg" alt="Linux" width="40" height="40" title="Linux" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Vercel-Dark.svg" alt="Vercel" width="40" height="40" title="Vercel" style="margin: 5px;" />
     </td>
     
     <!-- COLUMN 2: MLOPS & AI STACK -->
     <td align="center" valign="top">
       <br/>
-      <img src="icons/Python-Dark.svg" alt="Python" width="40" height="40" title="Python" style="margin: 5px;" />
-      <img src="icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" style="margin: 5px;" />
-      <img src="icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/Python-Dark.svg" alt="Python" width="40" height="40" title="Python" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TensorFlow-Dark.svg" alt="TensorFlow" width="40" height="40" title="TensorFlow" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/PyTorch-Dark.svg" alt="PyTorch" width="40" height="40" title="PyTorch" style="margin: 5px;" />
     </td>
 
     <!-- COLUMN 3: SOFTWARE FOUNDATIONS -->
     <td align="center" valign="top">
       <br/>
-      <img src="icons/React-Dark.svg" alt="React" width="40" height="40" title="React" style="margin: 5px;" />
-      <img src="icons/NextJS-Dark.svg" alt="Next.js" width="40" height="40" title="Next.js" style="margin: 5px;" />
-      <img src="icons/NestJS-Dark.svg" alt="NestJS" width="40" height="40" title="NestJS" style="margin: 5px;" />
-      <img src="icons/NodeJS-Dark.svg" alt="Node.js" width="40" height="40" title="Node.js" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/React-Dark.svg" alt="React" width="40" height="40" title="React" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NextJS-Dark.svg" alt="Next.js" width="40" height="40" title="Next.js" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NestJS-Dark.svg" alt="NestJS" width="40" height="40" title="NestJS" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/NodeJS-Dark.svg" alt="Node.js" width="40" height="40" title="Node.js" style="margin: 5px;" />
       <br/><br/>
-      <img src="icons/TypeScript.svg" alt="TypeScript" width="40" height="40" title="TypeScript" style="margin: 5px;" />
-      <img src="icons/JavaScript.svg" alt="JavaScript" width="40" height="40" title="JavaScript" style="margin: 5px;" />
-      <img src="icons/TailwindCSS-Dark.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TypeScript.svg" alt="TypeScript" width="40" height="40" title="TypeScript" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/JavaScript.svg" alt="JavaScript" width="40" height="40" title="JavaScript" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/TailwindCSS-Dark.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS" style="margin: 5px;" />
       <br/><br/>
-      <img src="icons/MongoDB.svg" alt="MongoDB" width="40" height="40" title="MongoDB" style="margin: 5px;" />
-      <img src="icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" style="margin: 5px;" />
-      <img src="icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" title="MySQL" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/MongoDB.svg" alt="MongoDB" width="40" height="40" title="MongoDB" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" style="margin: 5px;" />
+      <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/MySQL-Dark.svg" alt="MySQL" width="40" height="40" title="MySQL" style="margin: 5px;" />
     </td>
   </tr>
 </table>
