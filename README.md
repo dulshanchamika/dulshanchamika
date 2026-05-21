@@ -61,34 +61,33 @@ Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **
 
 ## 🚀 &nbsp;Featured Projects
 
-<table align="center" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/dulshanchamika">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Explainable AI Robo-Advisor" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/dulshanchamika">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/dulshanchamika">
-        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/dulshanchamika?tab=repositories">
-        <img src="https://img.shields.io/badge/Explore%20All%20Repositories%20→-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" height="44" />
-      </a>
-    </td>
-  </tr>
-</table>
+### 🤖 &nbsp;Explainable AI Robo-Advisory System
+> An explainable financial advisor designed to deliver transparent, interpretable, and trustworthy investment recommendations.
 
-<br/>
+`Python` `TensorFlow` `Explainable AI` &nbsp; **FINAL YEAR RESEARCH • ONGOING**
+
+---
+
+### 💬 &nbsp;Chatterly — Real-Time Chat Platform
+> A feature-rich chat platform with custom Socket.io servers, JWT session safety, Cloudinary storage, and Arcjet security layers.
+
+`React` `Socket.IO` `Node.js` `MongoDB` `Arcjet`
+
+---
+
+### 🐳 &nbsp;ML Model Deployment (Docker & MLflow)
+> Containerized, high-performance serving architectures designed for scaling production machine learning model endpoint delivery APIs.
+
+`Docker` `MLflow` `FastAPI` `CI/CD`
+
+---
+
+<p align="center">
+  <a href="https://github.com/dulshanchamika?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories%20→-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
+  </a>
+</p>
+
 
 ---
 
