@@ -6,7 +6,7 @@
 <!-- Dynamic Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&random=false&width=600&height=28&lines=DevOps+%26+MLOps+Engineer;Cloud+Infrastructure+Specialist;Full-Stack+Developer;Automating+Everything+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&random=false&width=600&height=28&lines=DevOps+%26+MLOps+Engineer;Full-Stack+Developer;Automating+Everything+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,9 +27,31 @@ Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **
 
 ## 🛠️ &nbsp;Tech Stack
 
+<h4 align="center">Cloud & DevOps</h4>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,githubactions,linux,py,tensorflow,pytorch,ts,js,react,nextjs,nestjs,nodejs,tailwind,postgres,mongodb,mysql,git,vercel&perline=8&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,githubactions,linux&theme=dark" alt="Cloud & DevOps" />
+  </a>
+</p>
+
+<h4 align="center">MLOps & Machine Learning</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch&theme=dark" alt="MLOps & ML" />
+  </a>
+</p>
+
+<h4 align="center">Full-Stack Development</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nestjs,nodejs,tailwind&theme=dark" alt="Full-Stack" />
+  </a>
+</p>
+
+<h4 align="center">Databases & Tools</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,git,vercel&theme=dark" alt="Databases & Tools" />
   </a>
 </p>
 
@@ -39,31 +61,32 @@ Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **
 
 ## 🚀 &nbsp;Featured Projects
 
-<div align="center">
-  <a href="https://github.com/dulshanchamika">
-    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Explainable AI Robo-Advisor" width="420" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/dulshanchamika">
-    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" width="420" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/dulshanchamika">
-    <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" width="420" />
-  </a>
-</div>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/dulshanchamika?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories%20→-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-  </a>
-</p>
+<table align="center" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/dulshanchamika">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-robo-advisor.svg" alt="Explainable AI Robo-Advisor" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/dulshanchamika">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-chatterly.svg" alt="Chatterly" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/dulshanchamika">
+        <img src="https://raw.githubusercontent.com/dulshanchamika/dulshanchamika/main/icons/card-mlops-deployment.svg" alt="ML Model Deployment" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/dulshanchamika?tab=repositories">
+        <img src="https://img.shields.io/badge/Explore%20All%20Repositories%20→-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" height="44" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -84,6 +107,10 @@ Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **
 </p>
 
 <br/>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dulshanchamika&bg_color=0d1117&color=a855f7&line=6366f1&point=a855f7&area=true&area_color=6366f1&border_color=30363d&hide_border=false&radius=12" alt="Contribution Graph" width="95%" />
+</p>
 
 ---
 
