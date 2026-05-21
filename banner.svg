@@ -156,12 +156,11 @@
     <circle cx="100" cy="150" r="42" class="glass-base node-glow" style="stroke: #06b6d4;" />
     <circle cx="100" cy="150" r="38" class="glass-base" />
     
-    <!-- DevOps Vector Symbol (Cloud + Database) -->
-    <path d="M 90,146 A 8,8 0 0,1 106,146 A 6,6 0 0,1 114,152 A 5,5 0 0,1 109,158 L 91,158 A 5,5 0 0,1 86,152 A 6,6 0 0,1 90,146 Z" fill="none" stroke="#06b6d4" stroke-width="2" />
-    <ellipse cx="100" cy="136" rx="12" ry="3" fill="none" stroke="#06b6d4" stroke-width="1.5" />
-    <ellipse cx="100" cy="141" rx="12" ry="3" fill="none" stroke="#06b6d4" stroke-width="1.5" />
-    <line x1="88" y1="136" x2="88" y2="141" stroke="#06b6d4" stroke-width="1.5"/>
-    <line x1="112" y1="136" x2="112" y2="141" stroke="#06b6d4" stroke-width="1.5"/>
+    <!-- Circular Arrows Icon (CI/CD Cycle) -->
+    <path d="M 88,144 A 14,14 0 0,1 112,144" fill="none" stroke="#06b6d4" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="112,140 118,144 112,148" fill="#06b6d4" />
+    <path d="M 112,156 A 14,14 0 0,1 88,156" fill="none" stroke="#06b6d4" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="88,152 82,156 88,160" fill="#06b6d4" />
     
     <!-- Label -->
     <text x="100" y="208" font-family="'Inter', sans-serif" font-size="8" font-weight="800" fill="#06b6d4" text-anchor="middle" letter-spacing="1">DEVOPS</text>
@@ -176,14 +175,26 @@
     <circle cx="700" cy="150" r="42" class="glass-base node-glow" style="stroke: #d946ef;" />
     <circle cx="700" cy="150" r="38" class="glass-base" />
     
-    <!-- Neural Net / AI Node Vector Shape -->
-    <circle cx="700" cy="140" r="3" fill="#d946ef" />
-    <circle cx="688" cy="155" r="3" fill="#d946ef" />
-    <circle cx="712" cy="155" r="3" fill="#d946ef" />
-    <line x1="700" y1="140" x2="688" y2="155" stroke="#ffffff" stroke-width="1.5" opacity="0.8" />
-    <line x1="700" y1="140" x2="712" y2="155" stroke="#ffffff" stroke-width="1.5" opacity="0.8" />
-    <line x1="688" y1="155" x2="712" y2="155" stroke="#ffffff" stroke-width="1.5" opacity="0.8" />
-    <circle cx="700" cy="152" r="1.5" fill="#ffffff" />
+    <!-- Neural Network Diagram (3-layer) -->
+    <!-- Input layer -->
+    <circle cx="686" cy="141" r="3.5" fill="none" stroke="#d946ef" stroke-width="1.8" />
+    <circle cx="686" cy="159" r="3.5" fill="none" stroke="#d946ef" stroke-width="1.8" />
+    <!-- Hidden layer -->
+    <circle cx="700" cy="136" r="3.5" fill="none" stroke="#d946ef" stroke-width="1.8" />
+    <circle cx="700" cy="150" r="3.5" fill="#d946ef" fill-opacity="0.3" stroke="#d946ef" stroke-width="1.8" />
+    <circle cx="700" cy="164" r="3.5" fill="none" stroke="#d946ef" stroke-width="1.8" />
+    <!-- Output layer -->
+    <circle cx="714" cy="150" r="3.5" fill="#d946ef" fill-opacity="0.5" stroke="#d946ef" stroke-width="1.8" />
+    <!-- Connections -->
+    <line x1="689" y1="141" x2="697" y2="136" stroke="#d946ef" stroke-width="1" opacity="0.45" />
+    <line x1="689" y1="141" x2="697" y2="150" stroke="#d946ef" stroke-width="1" opacity="0.45" />
+    <line x1="689" y1="141" x2="697" y2="164" stroke="#d946ef" stroke-width="1" opacity="0.3" />
+    <line x1="689" y1="159" x2="697" y2="136" stroke="#d946ef" stroke-width="1" opacity="0.3" />
+    <line x1="689" y1="159" x2="697" y2="150" stroke="#d946ef" stroke-width="1" opacity="0.45" />
+    <line x1="689" y1="159" x2="697" y2="164" stroke="#d946ef" stroke-width="1" opacity="0.45" />
+    <line x1="703" y1="136" x2="711" y2="150" stroke="#d946ef" stroke-width="1" opacity="0.45" />
+    <line x1="703" y1="150" x2="711" y2="150" stroke="#d946ef" stroke-width="1" opacity="0.55" />
+    <line x1="703" y1="164" x2="711" y2="150" stroke="#d946ef" stroke-width="1" opacity="0.45" />
     
     <!-- Label -->
     <text x="700" y="208" font-family="'Inter', sans-serif" font-size="8" font-weight="800" fill="#d946ef" text-anchor="middle" letter-spacing="1">MLOPS &amp; AI</text>
