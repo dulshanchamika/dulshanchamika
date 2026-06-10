@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 &nbsp;About Me
 
-Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **Cloud Infrastructure**, **Automation**, and **MLOps Pipelines** — anchored by a strong foundation in **Software Engineering** and **Full-Stack Development**.
+Final year Computer Science undergraduate from **Sri Lanka**, specializing in **Cloud Infrastructure**, **Automation**, and **MLOps Pipelines** — anchored by a strong foundation in **Software Engineering** and **Full-Stack Development**.
 
 - 🔭 &nbsp;Currently working on **Explainable AI Robo-Advisory System** *(Final Year Research)*
 - 🌱 &nbsp;Currently learning **Advanced Kubernetes Patterns & MLOps at Scale**
