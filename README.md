@@ -1,140 +1,56 @@
-<!-- Custom Animated Banner -->
-<p align="center">
-  <img src="banner.svg" alt="Dulshan Chamika — DevOps & MLOps Engineer" width="100%" />
-</p>
+# Dulshan Chamika
 
-<!-- Dynamic Typing Animation -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&random=false&width=600&height=28&lines=DevOps+%26+MLOps+Engineer;Full-Stack+Developer;Automating+Everything+%E2%9A%A1" alt="Typing SVG" />
-  </a>
-</p>
+**Software Engineering Graduate | Full-Stack Developer | Backend Engineering**
 
-<br/>
+Sri Lanka · [LinkedIn](https://linkedin.com/in/dulshanchamika) · [Portfolio](https://dulshan-c-weerasinghe.vercel.app) · [Email](mailto:dulshanchamika2@gmail.com)
 
-## 🧑‍💻 &nbsp;About Me
+## About
 
-Final-year Computer Science undergraduate from **Sri Lanka**, specializing in **Cloud Infrastructure**, **Automation**, and **MLOps Pipelines** — anchored by a strong foundation in **Software Engineering** and **Full-Stack Development**.
+I am a Software Engineering graduate interested in building reliable web applications, backend services and practical software products. I have hands-on experience developing React frontends, Node.js/Express APIs, database-backed applications, authentication workflows and containerized development environments.
 
-- 🔭 &nbsp;Currently working on **Explainable AI Robo-Advisory System** *(Final Year Research)*
-- 🌱 &nbsp;Currently learning **Advanced Kubernetes Patterns & MLOps at Scale**
-- 💬 &nbsp;Ask me about **Cloud Infrastructure, CI/CD, ML Pipelines, Full-Stack Dev**
-- 📍 &nbsp;Based in **Sri Lanka**
+I completed a full-stack development internship at the Department of Coast Conservation and Coastal Resource Management, where I worked on web/mobile applications and Power BI reporting dashboards.
 
-<br/>
+## Technical Skills
 
----
+- **Languages:** JavaScript, TypeScript, Python, SQL
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, Socket.IO
+- **Databases & ORM:** PostgreSQL, MongoDB, Prisma, Drizzle ORM, Mongoose
+- **Testing:** Jest, Supertest, Vitest, React Testing Library
+- **DevOps & Cloud:** Docker, Docker Compose, Nginx, GitHub Actions, CI/CD, Linux, AWS EC2 deployment workflows, Google Cloud Run deployment configuration
+- **Tools:** Git, GitHub, Postman, Cloudinary, Arcjet
 
-## 🛠️ &nbsp;Tech Stack
+## Featured Projects
 
-<h4 align="center">Cloud & DevOps</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,githubactions,linux&theme=dark" alt="Cloud & DevOps" />
-  </a>
-</p>
+### [Task Manager Application](https://github.com/dulshanchamika/task-manager-app)
+Full-stack task management application built with React, Node.js, Express, PostgreSQL and Prisma. Includes task CRUD operations, search and filtering, a dashboard, Docker Compose orchestration, automated test workflows and a GitHub Actions pipeline configured for EC2 deployment.
 
-<h4 align="center">MLOps & Machine Learning</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch&theme=dark" alt="MLOps & ML" />
-  </a>
-</p>
+**Stack:** React · Vite · Node.js · Express · PostgreSQL · Prisma · Docker · Nginx · Jest · Supertest · Vitest
 
-<h4 align="center">Full-Stack Development</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nestjs,nodejs,tailwind&theme=dark" alt="Full-Stack" />
-  </a>
-</p>
+### [Authentication API Microservice](https://github.com/dulshanchamika/auth-api-microservice)
+Backend authentication service with registration, sign-in and sign-out flows, user-management endpoints, JWT authentication using HTTP-only cookies, role-based authorization, request validation and API security middleware.
 
-<h4 align="center">Databases & Tools</h4>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,git,vercel&theme=dark" alt="Databases & Tools" />
-  </a>
-</p>
+**Stack:** Node.js · Express · PostgreSQL · Neon · Drizzle ORM · JWT · bcrypt · Zod · Arcjet · Helmet · Jest · Supertest
 
-<br/>
+### [Chatterly – Real-Time Chat Application](https://github.com/dulshanchamika/Chatterly-Chatapp)
+MERN-based real-time messaging application using Socket.IO, with JWT authentication, password hashing, Cloudinary media uploads, transactional email integration and a responsive React interface.
 
----
+**Stack:** MongoDB · Express · React · Node.js · Socket.IO · Zustand · Cloudinary · Resend · Arcjet
 
-## 🚀 &nbsp;Featured Projects
+### [Secure Authentication Monorepo](https://github.com/dulshanchamika/authentication-api)
+A full-stack authentication application organized as a React frontend and Express backend, with Neon PostgreSQL, Drizzle ORM, Docker Compose, Nginx runtime proxy configuration and deployment configuration for Google Cloud Run.
 
-### 🤖 &nbsp;Explainable AI Robo-Advisory System
-> An explainable financial advisor designed to deliver transparent, interpretable, and trustworthy investment recommendations.
+**Stack:** React · Vite · Node.js · Express · PostgreSQL · Drizzle ORM · Docker · Nginx · Google Cloud Run
 
-`Python` `TensorFlow` `Explainable AI` &nbsp; **FINAL YEAR RESEARCH • ONGOING**
+## Currently Improving
 
----
+- Backend architecture, API security and automated testing
+- Containerized application delivery and CI/CD workflows
+- Cloud deployment and maintainable full-stack application design
 
-### 💬 &nbsp;Chatterly — Real-Time Chat Platform
-> A feature-rich chat platform with custom Socket.io servers, JWT session safety, Cloudinary storage, and Arcjet security layers.
+## Connect
 
-`React` `Socket.IO` `Node.js` `MongoDB` `Arcjet`
-
----
-
-### 🐳 &nbsp;ML Model Deployment (Docker & MLflow)
-> Containerized, high-performance serving architectures designed for scaling production machine learning model endpoint delivery APIs.
-
-`Docker` `MLflow` `FastAPI` `CI/CD`
-
----
-
-<p align="center">
-  <a href="https://github.com/dulshanchamika?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories%20→-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-  </a>
-</p>
-
-
----
-
-## 📊 &nbsp;GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dulshanchamika&show_icons=true&rank_icon=github&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0d1117&border_color=30363d&border_radius=12&hide_border=false&cache_seconds=86400" alt="GitHub Stats" height="180" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulshanchamika&layout=compact&title_color=a855f7&text_color=cbd5e1&icon_color=6366f1&bg_color=0d1117&border_color=30363d&border_radius=12&cache_seconds=86400" alt="Top Languages" height="180" />
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dulshanchamika&theme=transparent&background=0d1117&border=30363d&stroke=6366f1&ring=a855f7&fire=a855f7&currStreakNum=cbd5e1&sideNums=cbd5e1&currStreakLabel=a855f7&sideLabels=6366f1&dates=64748b&border_radius=12" alt="GitHub Streak" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dulshanchamika&bg_color=0d1117&color=a855f7&line=6366f1&point=a855f7&area=true&area_color=6366f1&border_color=30363d&hide_border=false&radius=12" alt="Contribution Graph" width="95%" />
-</p>
-
----
-
-## 🤝 &nbsp;Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/dulshanchamika">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="mailto:dulshanchamika2@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>&nbsp;
-  <a href="https://instagram.com/dulshan__chamika">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>&nbsp;
-  <a href="https://fb.com/dulshanchamika2">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dulshanchamika&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile Views" />
-</p>
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0a071b,2e1065&height=120&section=footer" width="100%" />
+- [LinkedIn](https://linkedin.com/in/dulshanchamika)
+- [GitHub](https://github.com/dulshanchamika)
+- [Portfolio](https://dulshan-c-weerasinghe.vercel.app)
+- [Email](mailto:dulshanchamika2@gmail.com)
